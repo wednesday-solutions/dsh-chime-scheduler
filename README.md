@@ -1,8 +1,8 @@
 # dsh-chime-scheduler
 
-DeepSeek Harness plugin for [Chime Scheduler](https://schedule.getchime.co/?utm_source=dsh_market&utm_medium=directory&utm_campaign=scheduler_listings), the free social media scheduler. Write, schedule, publish, edit and delete posts on LinkedIn, X, YouTube, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy from the agent, with images and video.
+DeepSeek Harness plugin for [Chime Scheduler](https://schedule.getchime.co/?utm_source=dsh_market&utm_medium=directory&utm_campaign=scheduler_listings), the free social media scheduler. Write, schedule, publish, edit and delete posts on LinkedIn, X, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy from the agent, with images and video.
 
-Free forever on every network except X (5 cents a post, because X charges apps for every post). No channel limit, no API key.
+Free forever on every network except X (5 cents a post, because X charges apps for every post). No channel limit, no API key. For 5 channels, Buffer costs $30 a month, Postiz $29 and Sprout Social $99 (list prices for 1 user, billed monthly, checked 11 Dec 2026).
 
 It registers Chime Scheduler's hosted MCP server (`https://schedule.getchime.co/mcp`, Streamable HTTP, OAuth with dynamic client registration) with DeepSeek Harness's MCP manager and adds a **Chime Scheduler account** section to the Plugins page. You connect from the Plugins page and sign in in your browser; the first time you post to a network, the agent gives you a link to connect it.
 

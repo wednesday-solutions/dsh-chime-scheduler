@@ -1,7 +1,7 @@
 {
   "name": "dsh-chime-scheduler",
-  "version": "0.2.0",
-  "description": "DeepSeek Harness plugin for Chime Scheduler, the free social media scheduler: write, schedule, publish, edit and delete posts on LinkedIn, X, YouTube, Bluesky, Mastodon and 9 more networks from the agent. Hosted MCP server with OAuth, shown on the Plugins page.",
+  "version": "0.3.0",
+  "description": "DeepSeek Harness plugin for Chime Scheduler, the free social media scheduler: write, schedule, publish, edit and delete posts on LinkedIn, X, YouTube, Pinterest, Bluesky and 10 more networks from the agent. Hosted MCP server with OAuth, shown on the Plugins page.",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
@@ -39,7 +39,11 @@
     "linkedin-scheduler",
     "x-scheduler",
     "content-calendar",
-    "chime-scheduler"
+    "chime-scheduler",
+    "free-social-media-scheduler",
+    "social-media-planner",
+    "pinterest-scheduler",
+    "buffer-alternative"
   ],
   "author": {
     "name": "Wednesday Solutions",
