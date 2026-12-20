@@ -1,6 +1,6 @@
 # dsh-chime-scheduler
 
-DeepSeek Harness plugin for [Chime Scheduler](https://schedule.getchime.co/?utm_source=dsh_market&utm_medium=directory&utm_campaign=scheduler_listings), the free social media scheduler. Write, schedule, publish, edit and delete posts on LinkedIn, X, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy from the agent, with images and video.
+DeepSeek Harness plugin for [Chime Scheduler](https://schedule.getchime.co/?utm_source=dsh_market&utm_medium=directory&utm_campaign=scheduler_listings), the free social media scheduler. Write, schedule, publish, edit and delete posts on LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy from the agent, with images and video.
 
 Free forever on every network except X (5 cents a post, because X charges apps for every post). No channel limit, no API key. For 5 channels, Buffer costs $30 a month, Postiz $29 and Sprout Social $99 (list prices for 1 user, billed monthly, checked 11 Dec 2026).
 
