@@ -1,7 +1,7 @@
 {
   "name": "dsh-chime-scheduler",
   "version": "0.4.0",
-  "description": "DeepSeek Harness plugin for Chime Scheduler, the free social media scheduler: write, schedule, publish, edit and delete posts on Facebook Pages, Instagram, Threads, LinkedIn, X and 13 more networks from the agent. Hosted MCP server with OAuth, shown on the Plugins page.",
+  "description": "DeepSeek Harness plugin for Chime Scheduler, the free social media scheduler: write, schedule, publish, edit and delete posts on Facebook Pages, Instagram, TikTok, Threads, LinkedIn, X and 14 more networks from the agent. Hosted MCP server with OAuth, shown on the Plugins page.",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
@@ -39,6 +39,7 @@
     "instagram-scheduler",
     "facebook-scheduler",
     "threads-scheduler",
+    "tiktok-scheduler",
     "linkedin-scheduler",
     "x-scheduler",
     "content-calendar",
